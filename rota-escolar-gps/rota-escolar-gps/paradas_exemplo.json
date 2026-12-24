@@ -1,0 +1,16 @@
+{
+  "capacidade": 20,
+  "garagem": {"nome": "Garagem da Prefeitura", "lat": -7.1700, "lon": -35.8700},
+  "escola": {"nome": "Escola Municipal (exemplo)", "lat": -7.1900, "lon": -35.8300},
+  "paradas": [
+    {"nome": "Sítio Barra",          "lat": -7.1500, "lon": -35.8800, "alunos": 4},
+    {"nome": "Sítio Lagoa Funda",    "lat": -7.1450, "lon": -35.8600, "alunos": 3},
+    {"nome": "Fazenda Boa Vista",    "lat": -7.1550, "lon": -35.8450, "alunos": 5},
+    {"nome": "Sítio Riacho Seco",    "lat": -7.1650, "lon": -35.8350, "alunos": 2},
+    {"nome": "Comunidade Alto Verde","lat": -7.1800, "lon": -35.8500, "alunos": 6},
+    {"nome": "Sítio Pedra Branca",   "lat": -7.1950, "lon": -35.8600, "alunos": 4},
+    {"nome": "Sítio Mata Fresca",    "lat": -7.2050, "lon": -35.8450, "alunos": 3},
+    {"nome": "Sítio Cacimba Nova",   "lat": -7.2100, "lon": -35.8800, "alunos": 5},
+    {"nome": "Assentamento Esperança","lat": -7.1850, "lon": -35.8900, "alunos": 4}
+  ]
+}
